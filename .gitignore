@@ -1,0 +1,19 @@
+# System files
+thumbs.db
+.DS_Store
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build outputs
+bin/
+obj/
+dist/
+node_modules/
+
+# Agent runtime (optional, depending on preference, but SESSION_STATE changes often)
+# Keeping it for now as it tracks state, but might be noisy.
+# .antigravity/agent/runtime/SESSION_STATE.md
